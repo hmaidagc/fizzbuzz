@@ -1,3 +1,6 @@
 export function fizzbuzz(number: number) {
-  return ''
+  if (number % 3 === 0) {
+    return 'Fizz'
+  }
+  return `${number}`
 }
